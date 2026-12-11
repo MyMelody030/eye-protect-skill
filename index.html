@@ -135,44 +135,40 @@
 
     <!-- 頂部導覽列 -->
     <header class="sticky top-0 z-40 bg-white/85 backdrop-blur-md border-b border-rosePetal-100 shadow-sm">
-                <!-- 手機版快速導覽列 -->
-                <div class="md:hidden flex overflow-x-auto gap-2 px-4 py-2 bg-rosePetal-50/90 border-t border-rosePetal-100 text-xs font-medium whitespace-nowrap">
-                    <a href="#encyclopedia" class="px-3 py-1.5 rounded-full bg-white text-rosePetal-700 shadow-xs">📚 百科圖鑑</a>
-                    <a href="#toolkit" class="px-3 py-1.5 rounded-full bg-white text-rosePetal-700 shadow-xs">⏰ 護眼工具</a>
-                    <a href="#smart-care" class="px-3 py-1.5 rounded-full bg-white text-rosePetal-700 shadow-xs">🩺 智慧照護</a>
-                    <a href="#vision-test" class="px-3 py-1.5 rounded-full bg-white text-rosePetal-700 shadow-xs">👁️ 視覺檢測</a>
-                    <a href="#nutrition" class="px-3 py-1.5 rounded-full bg-white text-rosePetal-700 shadow-xs">🥗 營養檢核</a>
-                </div>
-                    <div>
-                        <span class="font-bold text-lg sm:text-xl tracking-tight text-rosePetal-900 block leading-none">睛彩守護</span>
-                        <span class="text-xs text-rosePetal-500 font-medium">全方位護眼衛教互動百科</span>
-                    </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-3">
+                <!-- 品牌標題區（放大並置中/對齊） -->
+                <a href="#" class="text-center lg:text-left shrink-0 group">
+                    <span class="font-bold text-2xl sm:text-3xl tracking-tight text-rosePetal-900 group-hover:text-rosePetal-600 transition block leading-tight">睛彩守護</span>
+                    <span class="text-sm sm:text-base text-rosePetal-500 font-semibold block leading-snug">全方位護眼衛教互動百科</span>
                 </a>
 
-                <!-- 桌面版導覽連結 -->
-                <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-rosePetal-800">
-                    <a href="#encyclopedia" class="hover:text-rosePetal-500 transition py-2">全眼疾百科</a>
-                    <a href="#smart-care" class="hover:text-rosePetal-500 transition py-2">智慧照護</a>
-                    <a href="#toolkit" class="hover:text-rosePetal-500 transition py-2">護眼工具箱</a>
-                    <a href="#vision-test" class="hover:text-rosePetal-500 transition py-2">互動視覺檢測</a>
-                    <a href="#nutrition" class="hover:text-rosePetal-500 transition py-2">營養與習慣檢核</a>
+                <!-- 桌面/平板導覽連結（放大並居中排列） -->
+                <nav class="hidden md:flex flex-wrap items-center justify-center gap-4 lg:gap-6 text-sm lg:text-base font-semibold text-rosePetal-800">
+                    <a href="#encyclopedia" class="hover:text-rosePetal-500 transition py-1.5 whitespace-nowrap">全眼疾百科</a>
+                    <a href="#smart-care" class="hover:text-rosePetal-500 transition py-1.5 whitespace-nowrap">智慧照護</a>
+                    <a href="#toolkit" class="hover:text-rosePetal-500 transition py-1.5 whitespace-nowrap">護眼工具箱</a>
+                    <a href="#vision-test" class="hover:text-rosePetal-500 transition py-1.5 whitespace-nowrap">互動視覺檢測</a>
+                    <a href="#nutrition" class="hover:text-rosePetal-500 transition py-1.5 whitespace-nowrap">營養與習慣檢核</a>
                 </nav>
 
                 <!-- 右側一鍵濾藍光按鈕 -->
-                <div class="flex items-center gap-2">
-                    <button id="blue-light-btn" onclick="toggleBlueLightFilter()" class="flex items-center gap-2 px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-rosePetal-100 text-rosePetal-700 hover:bg-rosePetal-200 border border-rosePetal-200 transition shadow-sm active:scale-95">
+                <div class="flex items-center justify-center shrink-0">
+                    <button id="blue-light-btn" onclick="toggleBlueLightFilter()" class="flex items-center gap-2 px-4 py-2.5 rounded-full text-sm font-semibold bg-rosePetal-100 text-rosePetal-700 hover:bg-rosePetal-200 border border-rosePetal-200 transition shadow-sm active:scale-95 whitespace-nowrap">
                         <i id="blue-light-icon" class="fa-solid fa-sun text-amber-500"></i>
                         <span id="blue-light-text">開啟暖色護眼</span>
                     </button>
                 </div>
             </div>
         </div>
-        <!-- 手機版快速導覽列 -->
-        <div class="md:hidden flex overflow-x-auto gap-2 px-4 py-2 bg-rosePetal-50/90 border-t border-rosePetal-100 text-xs font-medium whitespace-nowrap">
-            <a href="#encyclopedia" class="px-3 py-1.5 rounded-full bg-white text-rosePetal-700 shadow-xs">📚 百科圖鑑</a>
-            <a href="#toolkit" class="px-3 py-1.5 rounded-full bg-white text-rosePetal-700 shadow-xs">⏰ 護眼工具</a>
-            <a href="#vision-test" class="px-3 py-1.5 rounded-full bg-white text-rosePetal-700 shadow-xs">👁️ 視覺檢測</a>
-            <a href="#nutrition" class="px-3 py-1.5 rounded-full bg-white text-rosePetal-700 shadow-xs">🥗 營養檢核</a>
+
+        <!-- 手機版快速導覽列（居中且字體放大） -->
+        <div class="md:hidden flex flex-wrap justify-center gap-2 px-4 py-2.5 bg-rosePetal-50/90 border-t border-rosePetal-100 text-xs sm:text-sm font-semibold">
+            <a href="#encyclopedia" class="px-3 py-1.5 rounded-full bg-white text-rosePetal-700 shadow-xs whitespace-nowrap">📚 全眼疾百科</a>
+            <a href="#smart-care" class="px-3 py-1.5 rounded-full bg-white text-rosePetal-700 shadow-xs whitespace-nowrap">🩺 智慧照護</a>
+            <a href="#toolkit" class="px-3 py-1.5 rounded-full bg-white text-rosePetal-700 shadow-xs whitespace-nowrap">⏰ 護眼工具箱</a>
+            <a href="#vision-test" class="px-3 py-1.5 rounded-full bg-white text-rosePetal-700 shadow-xs whitespace-nowrap">👁️ 視覺檢測</a>
+            <a href="#nutrition" class="px-3 py-1.5 rounded-full bg-white text-rosePetal-700 shadow-xs whitespace-nowrap">🥗 營養檢核</a>
         </div>
     </header>
 
